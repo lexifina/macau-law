@@ -1,0 +1,531 @@
+# REGIÃO ADMINISTRATIVA ESPECIAL DE MACAU
+
+# Lei n.º 10/2000
+
+# O conteúdo deste diploma legal foi republicado pelo Despacho do Chefe do Executivo n.º 180/2024
+
+## Comissariado contra a Corrupção da Região Administrativa Especial de Macau
+
+A Assembleia Legislativa decreta, nos termos da alínea 1) do artigo 71.º da Lei Básica da Região Administrativa Especial de Macau, para valer como lei, o seguinte:
+
+## CAPÍTULO I
+
+## Natureza, estatuto, missão, atribuições e competências do Comissariado contra a Corrupção
+
+## Artigo 1.º
+
+## Natureza
+
+O Comissariado contra a Corrupção, abreviadamente designado por CCAC, é um órgão público que se rege pela presente lei.
+
+## Artigo 2.º
+
+## Estatuto
+
+O Comissariado contra a Corrupção funciona como órgão independente e o Comissário contra a Corrupção responde perante o Chefe do Executivo.
+
+## Artigo 2.º-A
+
+## Missão e âmbito de actuação
+
+1. O Comissariado contra a Corrupção tem por missão promover acções de prevenção e investigação da prática de crimes de corrupção e de crimes conexos de fraude, nomeadamente dos crimes económico-financeiros, cometidos de forma organizada, ou de dimensão internacional ou transregional, no âmbito das actividades do sector público e do sector privado, praticar actos de investigação e de inquérito referentes a actos de corrupção activa no comércio externo, bem como exercer acções de provedoria de justiça, promovendo a defesa dos direitos, liberdades, garantias e interesses legítimos das pessoas, em conformidade com as suas atribuições.
+
+2. As acções de provedoria de justiça exercem-se, nomeadamente, no âmbito da actividade dos serviços da Administração Pública, das pessoas colectivas de direito público, das empresas públicas ou de capitais maioritariamente públicos, concessionárias de serviços públicos ou de exploração de bens do domínio público, podendo ainda incidir em relações entre particulares que impliquem uma especial relação de domínio, no âmbito da protecção de direitos, liberdades e garantias.
+
+## Artigo 3.º
+
+## Atribuições
+
+1. Constituem atribuições do Comissariado contra a Corrupção:
+
+1) Desenvolver acções de prevenção e de repressão da prática de crimes de corrupção e de crimes conexos de fraude no sector público e no sector privado;
+
+2) Praticar actos de investigação e de inquérito referentes a crimes de corrupção e a crimes conexos de fraude, praticados pelos funcionários, no respeito pela legislação penal e processual penal, sem prejuízo das atribuições conferidas por lei nesta matéria a outros organismos;
+
+3) Praticar actos de investigação e de inquérito referentes a crimes de corrupção e a crimes conexos de fraude, verificados no sector privado, no respeito pela legislação penal e processual penal, sem prejuízo das atribuições conferidas por lei nesta matéria a outros organismos;
+
+4) Praticar actos de investigação e de inquérito referentes a actos de corrupção activa no comércio externo, no respeito pela legislação penal e processual penal, sem prejuízo das atribuições conferidas por lei nesta matéria a outros organismos;
+
+5) Praticar actos de investigação e de inquérito referentes a crimes de corrupção e a crimes conexos de fraude, praticados no âmbito do recenseamento eleitoral e das eleições para órgãos da Região Administrativa Especial de Macau, no respeito pela legislação penal e processual penal, sem prejuízo das atribuições conferidas por lei nesta matéria a outros organismos;
+
+6) Exercer acções de provedoria de justiça, promovendo a defesa dos direitos, liberdades, garantias e interesses legítimos das pessoas, assegurando, através dos meios referidos no artigo seguinte e outros meios informais, a legalidade no exercício dos poderes públicos, bem como a justiça e a eficiência da administração pública.
+
+2. Para os efeitos deste artigo, são funcionários os definidos no artigo 336.º do Código Penal.
+
+3. Fica também abrangida nas atribuições referidas nas alíneas 1) a 3) do n.º 1 a actividade das instituições de crédito.
+
+## Artigo 4.º
+
+## Competências
+
+Ao Comissariado contra a Corrupção compete:
+
+1) Averiguar indícios ou notícias de factos que justifiquem fundadas suspeitas de crimes de corrupção e de crimes conexos de fraude no sector público e no sector privado, de actos de corrupção activa no comércio externo, de delitos contra o património público, de exercício abusivo de funções públicas, de actos lesivos do interesse público ou dos crimes a que se refere a alínea 5) do n.º 1 do artigo anterior;
+
+2) Proceder a todas as investigações e demais actos de inquérito que considere necessários para o desempenho das suas atribuições;
+
+3) Efectuar, com ou sem aviso, visitas de inspecção a todo e qualquer sector de entidades públicas, examinando documentos, ouvindo os respectivos funcionários ou pedindo as informações que repute convenientes;
+
+4) Promover e requisitar a realização de inquéritos, sindicâncias, diligências de investigação ou outras tendentes a averiguar da legalidade de actos ou procedimentos administrativos, no âmbito das relações entre as entidades públicas e os particulares;
+
+5) Fiscalizar a licitude e a correcção administrativa de actos que envolvam interesses patrimoniais;
+
+6) Denunciar às entidades competentes para o exercício da acção disciplinar os indícios de infracções que apurar;
+
+7) Acompanhar, sempre que as circunstâncias o aconselhem, o andamento de quaisquer processos nas entidades competentes para procedimento criminal ou disciplinar;
+
+8) Enviar pessoal temporariamente para as entidades públicas, por sua solicitação, para efectuar o acompanhamento presencial de procedimentos administrativos;
+
+9) Dar conhecimento do resultado das suas principais averiguações ao Chefe do Executivo e comunicar-lhe os actos praticados por titulares dos principais cargos e dos outros cargos referidos na alínea a) do n.º 2 do artigo 336.º do Código Penal que se enquadrem no âmbito das suas atribuições;
+
+10) Relativamente às deficiências de normas jurídicas que verificar, nomeadamente às que afectem direitos, liberdades, garantias ou interesses legítimos das pessoas, formular recomendações ou sugestões para a sua interpretação, alteração ou revogação, ou para a elaboração de novas normas jurídicas, mas quando se tratem de matérias que caiam no âmbito da competência da Assembleia Legislativa, limitar-se a informar por escrito o Chefe do Executivo da sua posição;
+
+11) Propor ao Chefe do Executivo a prática de actos normativos tendentes a melhorar o funcionamento dos serviços e o respeito pela legalidade administrativa, designadamente no sentido de eliminação de factores que facilitem a corrupção e práticas ilícitas ou eticamente reprováveis;
+
+12) Propor ao Chefe do Executivo a adopção de medidas administrativas com vista à melhoria dos serviços prestados pela Administração Pública;
+
+13) Dirigir recomendações directamente aos órgãos competentes com vista à correcção de actos ou procedimentos administrativos ilegais ou injustos, ou à prática de actos devidos;
+
+14) Reapreciar, sempre que as circunstâncias o aconselhem, os actos ou procedimentos administrativos referidos na alínea anterior, com vista ao aperfeiçoamento da acção administrativa pública;
+
+15) Tornar públicas, através da comunicação social, posições suas decorrentes do desempenho das atribuições previstas nas várias alíneas do n.º 1 do artigo anterior, ou as respectivas notícias, mas sempre no respeito do seu dever de sigilo;
+
+16) Procurar, em colaboração com os órgãos e serviços competentes, as soluções mais adequadas à defesa dos interesses legítimos das pessoas e ao aperfeiçoamento da acção administrativa;
+
+17) Realizar acções de sensibilização destinadas a prevenir a prática de crimes de corrupção e de crimes conexos de fraude no sector público e no sector privado, bem como de actos de ilegalidade administrativa, motivando os cidadãos a adoptar precauções e a evitar os actos e as situações que facilitem a ocorrência de condutas criminosas;
+
+18) Cooperar com entidades públicas ou privadas, locais ou do exterior, com vista a promover modos de funcionamento e de gestão íntegros no sector público e no sector privado da Região Administrativa Especial de Macau;
+
+19) Promover a cooperação e o intercâmbio com entidades ou organizações de combate à corrupção e de provedoria de justiça exteriores à Região Administrativa Especial de Macau, assegurando, nomeadamente, a recepção, resposta ou encaminhamento de pedidos de informação para outras entidades, bem como difundindo informações provenientes dessas entidades ou organizações;
+
+20) Promover na Região Administrativa Especial de Macau a implementação de convenções, tratados, acordos e protocolos, de âmbito regional e internacional, no domínio do combate à corrupção e da provedoria de justiça;
+
+21) Exercer os demais poderes que lhe forem conferidos por lei.
+
+## Artigo 5.º
+
+## Dever geral de cooperação
+
+Todas as pessoas singulares e colectivas, de direito público e de direito privado, com salvaguarda dos respectivos direitos e interesses legítimos, têm o dever de colaborar com o Comissariado contra a Corrupção.
+
+## Artigo 6.º
+
+## Deveres especiais de cooperação
+
+1. O Comissariado contra a Corrupção, no desempenho das suas atribuições referidas na alínea 6) do n.º 1 do artigo 3.º, tem direito à cooperação necessária das entidades públicas, podendo requisitar às que para o efeito sejam competentes quaisquer investigações, inquéritos, sindicâncias, peritagens, análises, exames ou diligências necessárias.
+
+2. As entidades referidas no número anterior são obrigadas a prestar informações ao Comissariado contra a Corrupção e a fornecer-lhe documentos e demais elementos ao seu dispor, bem como atender às solicitações pelo mesmo formuladas, podendo ser-lhes fixado um prazo para o seu cumprimento.
+
+3. Para o desempenho das atribuições referidas nas alíneas 1) e 6) do n.º 1 do artigo 3.º, as entidades públicas, sem prejuízo dos procedimentos previstos na lei, são obrigadas a transmitir ao Comissariado contra a Corrupção as informações de âmbito criminal e disciplinar de que tenham conhecimento e que se verifiquem no seu âmbito de actuação, podendo ser-lhes fixado um prazo para o seu cumprimento.
+
+4. O Comissariado contra a Corrupção e os órgãos de polícia criminal devem cooperar no âmbito das respectivas atribuições.
+
+5. O Comissariado contra a Corrupção tem acesso por qualquer forma, incluindo a via informática, à informação contida nos ficheiros da Administração e das entidades públicas e autónomas, necessária ao desempenho das suas atribuições, e para efeitos de inquérito penal, à contida nos ficheiros das entidades exploradoras de serviços de telecomunicações relativa à identidade dos possuidores de meios de telecomunicações.
+
+6. Às investigações e inquéritos da responsabilidade do Comissariado contra a Corrupção é aplicável o regime do segredo de justiça instituído na lei penal e processual penal.
+
+## Artigo 7.º
+
+## Casos de não punição
+
+1. Relativamente aos crimes de corrupção, a punição ou a acusação podem não ter lugar se o agente auxiliar concretamente na recolha de provas decisivas para o apuramento do crime, designadamente para a identificação de outros responsáveis.
+
+2. Não é punível a conduta de quem, prévia e devidamente autorizado por despacho fundamentado do Comissário contra a Corrupção, e para os fins previstos nas alíneas 2) a 5) do n.º 1 do artigo 3.º, aceitar instrumentalmente, por si ou por intermédio de um terceiro, solicitação ilícita formulada por funcionário ou não funcionário, se tal se mostrar adequado à prova do cometimento de qualquer um dos crimes incluídos no âmbito de aplicação da presente lei.
+
+3. Pode igualmente ser autorizada a aceitação instrumental de benefícios, se tal se mostrar adequado à prova do cometimento de qualquer um dos crimes previstos nas alíneas 2) a 5) do n.º 1 do artigo 3.º.
+
+## Artigo 8.º
+
+## Dispensa do dever de sigilo
+
+1. O dever de sigilo, não expressamente protegido pela lei, de quaisquer pessoas, singulares ou colectivas, de direito público ou de direito privado, cede perante o dever de cooperação com o Comissariado contra a Corrupção.
+
+2. O dever de sigilo que impende sobre instituições de crédito, relativo a factos ou elementos das suas relações com clientes, pode ser dispensado pelo próprio cliente, mediante autorização concedida em auto elaborado pelo Comissariado contra a Corrupção, segundo as normas da lei penal ou processual penal.
+
+## Artigo 9.º
+
+## Iniciativa
+
+O Comissariado contra a Corrupção exerce as suas funções por iniciativa própria relativamente a factos que por qualquer modo cheguem ao seu conhecimento.
+
+## Artigo 10.º
+
+## Autonomia processual
+
+A actividade do Comissariado contra a Corrupção é independente dos meios de impugnação administrativa e contenciosa previstos na lei e não suspende nem interrompe prazos de qualquer natureza.
+
+## Artigo 11.º
+
+## Processo
+
+1. Os actos e diligências do Comissariado contra a Corrupção, praticados no âmbito das atribuições referidas nas alíneas 2) a 5) do n.º 1 do artigo 3.º, estão sujeitos, com as necessárias adaptações, às normas da legislação penal e processual penal, sem prejuízo do disposto na presente lei.
+
+2. A direcção dos actos e diligências referidos no número anterior cabe ao Comissário contra a Corrupção, não se aplicando o disposto na alínea b) do n.º 2 do artigo 42.º e no artigo 246.º do Código de Processo Penal.
+
+3. Relativamente aos actos processuais penais que cabem na sua competência, o Comissário contra a Corrupção e os seus adjuntos gozam do estatuto de autoridade de polícia criminal.
+
+4. O inquérito dirigido pelo Comissário contra a Corrupção compreende todos os actos e diligências processuais que, nos termos da legislação processual penal, cabem na competência das autoridades e órgãos de polícia criminal e as revistas, buscas e apreensões que, nos termos da legislação processual penal, cabem na competência do Ministério Público.
+
+5. Aos inquéritos abertos pelo Comissariado contra a Corrupção não se aplica o disposto no artigo 228.º do Código de Processo Penal.
+
+6. O disposto no artigo 258.º do Código de Processo Penal aplica-se, com as devidas adaptações, aos processos abertos pelo Comissariado contra a Corrupção, relativamente aos crimes que se enquadram no âmbito das suas atribuições.
+
+7. Relativamente aos crimes que se enquadram no âmbito das atribuições do Comissariado contra a Corrupção, deve ser-lhe remetida cópia do despacho de arquivamento ou da acusação, do despacho de pronúncia ou de não-pronúncia, e da sentença final.
+
+## Artigo 12.º
+
+## Outros actos e diligências
+
+1. Os actos e diligências do Comissariado contra a Corrupção, praticados no âmbito das atribuições referidas nas alíneas 1) e 6) do n.º 1 do artigo 3.º, não estão sujeitos a formalismos especiais, não podendo, todavia, adoptar, em matéria de recolha de provas, procedimentos que ofendam os direitos, liberdades, garantias e interesses legítimos das pessoas.
+
+2. Sempre que o reputar necessário para o apuramento dos factos, pode o Comissariado solicitar depoimentos a qualquer pessoa.
+
+3. O Comissariado pode, em qualquer momento e mediante decisão fundamentada, determinar o arquivamento dos processos, abstendo-se de actuar no seu âmbito, designadamente quando se trate de factos excluídos da sua esfera de competência ou no caso de insuficiência de prova.
+
+4. É sempre dado conhecimento da decisão final de cada processo às entidades que tenham solicitado a intervenção do Comissariado.
+
+5. Em caso de não aceitação ou de aceitação parcial das recomendações referidas na alínea 13) do artigo 4.º, o órgão recomendado deve responder, de forma fundamentada, no prazo de 15 dias úteis, podendo este prazo ser prorrogado, uma única vez por igual período, quando aquele alegue fundadamente a complexidade da matéria visada.
+
+6. Se uma recomendação sua não for aceite sem motivo ponderoso, o Comissariado contra a Corrupção pode expor o caso ao superior hierárquico ou à entidade tutelar da entidade nela visada e, uma vez esgotada a via hierárquica, deve comunicar, com a maior brevidade possível, a situação ao Chefe do Executivo.
+
+7. Os actos e diligências de que trata este artigo estão isentos de custas, do imposto do selo e de demais encargos.
+
+## Artigo 13.º
+
+## Encaminhamento para outros órgãos
+
+1. Quando o Comissariado contra a Corrupção reconhecer que os assuntos que lhe são apresentados ou submetidos devem ser objecto de meios de impugnação administrativa ou contenciosa especialmente previstos na lei, pode limitar-se a encaminhar os interessados para as entidades competentes.
+
+2. Independentemente do disposto no número anterior, e sempre que for caso disso, o Comissariado contra a Corrupção deve informar as pessoas que se lhe dirijam dos meios de impugnação administrativa e contenciosa ou outros ao seu alcance.
+
+## Artigo 14.º
+
+## Desobediência
+
+1. Incorrem na pena correspondente ao crime de desobediência aqueles que notificados, pessoalmente ou por outro meio idóneo, para depor, em virtude de recusa a anterior solicitação feita ao abrigo do n.º 2 do artigo 12.º, injustificadamente não compareçam à diligência ou recusem o depoimento.
+
+2. Incorrem na pena correspondente ao crime de desobediência qualificada:
+
+1) Aqueles que, não sendo os visados, por qualquer forma dificultem, intencional e injustificadamente, o exercício das funções do Comissariado contra a Corrupção;
+
+2) Aqueles que, nos termos da lei, tenham o dever de cumprir as obrigações impostas nos n.os 2 e 3 do artigo 6.º, mas não as cumpram até ao termo do prazo para o efeito fixado;
+
+3) Aqueles que, sendo funcionários nos termos do n.º 2 do artigo 3.º ou responsáveis ou trabalhadores das entidades referidas no n.º 3 do artigo 3.º, cometam a infracção descrita no n.º 1 deste artigo.
+
+3. Nos casos das alíneas 1) e 2) do número anterior, o procedimento criminal não prejudica a eventual responsabilidade civil ou disciplinar.
+
+## Artigo 15.º
+
+## Relatório anual
+
+1. O Comissariado contra a Corrupção apresenta ao Chefe do Executivo, até 31 de Março de cada ano, um relatório das suas actividades relativas ao ano anterior, o qual deve ser publicado no Boletim Oficial da Região Administrativa Especial de Macau.
+
+2. Quando estejam reunidas as condições técnicas e mediante autorização do Chefe do Executivo, a publicitação do relatório anual também pode ser feita com recurso a meios informáticos, devendo, neste caso, publicar-se no Boletim Oficial da Região Administrativa Especial de Macau o aviso sobre o acesso ao respectivo relatório.
+
+3. Para efeitos do disposto nos dois números anteriores, à publicação é aplicável, com as necessárias adaptações, o n.º 7 do artigo 12.º.
+
+## CAPÍTULO II
+
+## Comissário contra a Corrupção, adjuntos e pessoal de apoio
+
+## SECÇÃO I
+
+## Comissário contra a Corrupção
+
+## Artigo 16.º
+
+## Comissário
+
+O Comissário é o titular de todas as competências do Comissariado contra a Corrupção, podendo delegá-las nos seus adjuntos e, nos termos da legislação complementar à presente lei, no pessoal de apoio, sem prejuízo da faculdade de, a todo o tempo, avocar os poderes delegados.
+
+## Artigo 17.º
+
+## Nomeação
+
+O Comissário contra a Corrupção é indigitado pelo Chefe do Executivo e nomeado pelo Governo Popular Central.
+
+## Artigo 18.º
+
+## Incompatibilidades
+
+O Comissário contra a Corrupção não pode exercer outra função pública ou qualquer actividade privada, remunerada ou não, nem desempenhar quaisquer cargos em organizações de natureza política ou sindical, salvo o exercício, autorizado pelo Chefe do Executivo, de função pública que contribua para a prossecução do interesse público.
+
+## Artigo 19.º
+
+## Autoridade pública
+
+O Comissário contra a Corrupção goza do estatuto de autoridade pública, sem prejuízo do disposto no n.º 3 do artigo 11.º.
+
+## Artigo 20.º
+
+## Dever de sigilo
+
+O Comissário contra a Corrupção é obrigado a guardar sigilo relativamente aos factos de que tenha tido conhecimento no exercício ou por causa do exercício das suas funções, salvo se entender que tal sigilo se não impõe, em virtude da natureza dos mesmos factos.
+
+## Artigo 21.º
+
+## Direitos e regalias
+
+1. A remuneração do Comissário contra a Corrupção e o subsídio, a título de despesas de representação, a que tem direito, são definidos em diploma próprio, sem prejuízo do disposto no número seguinte.
+
+2. O Comissário contra a Corrupção tem os demais direitos e regalias correspondentes aos dos Secretários.
+
+3. O Comissário contra a Corrupção não pode ser prejudicado na estabilidade da sua carreira, no regime de segurança social e demais regalias de que beneficie, contando, designadamente, o tempo de serviço, para todos os efeitos legais, como prestado no lugar de origem.
+
+## Artigo 22.º
+
+## Imunidades
+
+O Comissário contra a Corrupção não responde civil ou criminalmente pelos actos preparatórios para a formulação de recomendações e pelas recomendações emitidas, nem pode ser detido ou preventivamente preso antes de pronunciado ou de designado dia para a audiência, excepto em flagrante delito por crime punível com pena de prisão de limite máximo superior a 3 anos.
+
+## Artigo 23.º
+
+## Suspensão, exoneração e renúncia
+
+1. O Comissário contra a Corrupção é suspenso do exercício das suas funções no dia em que seja notificado de despacho de pronúncia ou de despacho que designe dia para a audiência de julgamento, por crime doloso.
+
+2. A exoneração do Comissário contra a Corrupção é proposta pelo Chefe do Executivo ao Governo Popular Central.
+
+3. O Comissário contra a Corrupção pode renunciar ao cargo, mediante requerimento escrito apresentado ao Chefe do Executivo.
+
+## SECÇÃO II
+
+## Adjuntos
+
+## Artigo 24.º
+
+## Adjuntos
+
+1. O Comissário contra a Corrupção pode indigitar, para o coadjuvar, dois adjuntos de entre individualidades de reconhecido mérito, probidade e independência, cabendo a sua nomeação e exoneração ao Chefe do Executivo.
+
+2. O despacho de nomeação deve ser publicado no Boletim Oficial da Região Administrativa Especial de Macau.
+
+3. Os adjuntos têm a remuneração correspondente a 70% da estabelecida para o Comissário contra a Corrupção e os demais direitos e regalias atribuídos a director de Serviços (coluna 2).
+
+## Artigo 25.º
+
+## Substituição
+
+1. Em caso de ausência ou impedimento, o Comissário contra a Corrupção designa o adjunto que deva assumir as suas funções.
+
+2. Em caso de falta do Comissário, desempenhará as respectivas funções o adjunto mais antigo na posse até à nomeação do novo titular.
+
+## Artigo 26.º
+
+## Dever de sigilo
+
+Os adjuntos estão vinculados ao dever de absoluto sigilo relativamente aos factos de que tenham tido conhecimento no exercício ou por causa do exercício das suas funções, o qual só cederá mediante autorização do Comissário contra a Corrupção.
+
+## Artigo 27.º
+
+## Renúncia
+
+Os adjuntos podem renunciar ao cargo, mediante comunicação escrita ao Comissário contra a Corrupção.
+
+## Artigo 28.º
+
+## Remissões
+
+Aos adjuntos aplica-se o estipulado nos artigos 18.º, 19.º, 21.º, n.º 3, 22.º e 23.º, n.º 1.
+
+## SECÇÃO III
+
+## Pessoal de apoio
+
+## Artigo 29.º
+
+## Assessores, investigadores e demais pessoal
+
+1. O Comissário contra a Corrupção é apoiado por assessores, investigadores e demais pessoal necessário ao cabal desempenho das suas funções.
+
+2. O regime aplicável aos investigadores reporta-se à carreira do pessoal de investigação criminal da Polícia Judiciária, excepto no que se refere a cursos de formação, habilitação de condução de veículos motorizados, estágios e limites superiores de idade para ingresso na carreira.
+
+3. Para o exercício de funções de investigador é necessário satisfazer os seguintes requisitos e concluir com aproveitamento a formação proporcionada pelo Comissariado contra a Corrupção:
+
+1) Para as categorias de investigador especialista, investigador principal, investigador superior e investigador, estar habilitado com o ensino secundário complementar;
+
+2) Para as categorias de investigador-chefe geral, investigador-chefe principal, investigador-chefe superior e investigador-chefe, estar habilitado com o grau de licenciado ou equiparado, ou o grau de mestre ou doutor que corresponda a um ciclo de estudos integrados que não confira grau de licenciado, ou ser investigador especialista de reconhecido mérito.
+
+4. Para efeitos do disposto no n.º 2, as categorias de investigador-chefe geral, investigador-chefe principal, investigador-chefe superior, investigador-chefe, investigador especialista, investigador principal, investigador superior e investigador reportam-se respectivamente às de inspector chefe, inspector de 1.ª classe, inspector de 2.ª classe, subinspector, investigador criminal chefe, investigador criminal principal, investigador criminal de 1.ª classe e investigador criminal de 2.ª classe.
+
+5. Os investigadores nomeados para o exercício de funções de assessoria ou chefia no Comissariado contra a Corrupção, podem optar pelo vencimento que auferiam antes da sua nomeação, quando seja superior, sendo com base nesse vencimento que são calculadas as compensações para o regime de aposentação e sobrevivência ou as contribuições para o regime de previdência e que, caso se aposentem no exercício das funções em causa, é calculada a pensão de aposentação.
+
+## Artigo 29.º-A
+
+## Prémio de prestação de serviço a longo prazo
+
+1. Os investigadores do Comissariado contra a Corrupção, ainda que sejam nomeados para os cargos de Comissário contra a Corrupção e de adjunto, ou para o exercício de funções de direcção, assessoria ou chefia no Comissariado contra a Corrupção, têm direito, aquando do cancelamento da inscrição no Regime de Previdência dos Trabalhadores dos Serviços Públicos, ao prémio de prestação de serviço a longo prazo, desde que reúnam cumulativamente os seguintes requisitos:
+
+1) Terem completado 50 anos de idade;
+
+2) Terem, na qualidade referida neste número, tempo de contribuição não inferior a 25 anos.
+
+2. Exceptuam-se do disposto no número anterior os investigadores que tenham sido demitidos ou cessado definitivamente funções nos termos do regime disciplinar ou da lei penal.
+
+3. Para o cálculo do prémio de prestação de serviço a longo prazo, é aplicável o disposto no n.º 3 do artigo 21.º da Lei n.º 8/2006 (Regime de Previdência dos Trabalhadores dos Serviços Públicos).
+
+4. À liquidação, pagamento e prescrição do prémio de prestação de serviço a longo prazo é aplicável, com as necessárias adaptações, o disposto nos artigos 15.º e 16.º da Lei n.º 8/2006.
+
+## Artigo 30.º
+
+## Nomeação e exoneração
+
+O pessoal a que se refere o artigo 29.º é livremente nomeado e exonerado pelo Comissário contra a Corrupção, podendo ser transferido, destacado ou contratado, considerando-se, para todos os efeitos, em exercício de funções a partir da data determinada no despacho que o nomeie, ou no respectivo contrato, independentemente de quaisquer formalidades, salvo, quando não dispensada pelo Chefe do Executivo, publicação no Boletim Oficial da Região Administrativa Especial de Macau.
+
+## Artigo 31.º
+
+## Garantias de autoridade
+
+1. No exercício das suas funções, o pessoal de direcção e chefia e os assessores do Serviço do Comissariado contra a Corrupção gozam do estatuto de agente de autoridade, sendo considerados autoridades de polícia criminal quando, nos termos da legislação complementar à presente lei, lhes sejam delegadas competências para a direcção de inquérito penal.
+
+2. Os investigadores, quando afectos à realização de inquérito penal, gozam, no exercício das suas funções, do estatuto de órgão de polícia criminal, e o demais pessoal de apoio pode gozar do estatuto de agente de autoridade.
+
+## Artigo 31.º-A
+
+## Deveres especiais
+
+São deveres especiais dos investigadores e do pessoal de chefia e assessores com funções de investigação do Comissariado contra a Corrupção:
+
+1) Informar superiormente sobre quaisquer factos que possam conduzir ao seu impedimento funcional no âmbito das acções de prevenção e investigação;
+
+2) Garantir a vida e a integridade física dos detidos ou das pessoas que se encontrem sob a sua custódia ou protecção no estrito respeito pela honra e dignidade da pessoa humana;
+
+3) Identificar-se devidamente no momento em que procedam à identificação, ou realizem qualquer diligência privativa ou restritiva da liberdade;
+
+4) Actuar sem qualquer abuso de poder, prática arbitrária ou discriminatória;
+
+5) Impedir, no exercício das suas funções, qualquer prática abusiva, arbitrária ou discriminatória por terceiros;
+
+6) Relacionar-se correctamente com o público;
+
+7) Observar e cumprir com a diligência devida os trâmites, prazos e requisitos legais quando procedam a qualquer detenção.
+
+## Artigo 32.º
+
+## Pessoal em regime de colocação temporária
+
+Sempre que se revele útil ou conveniente, pode o Comissário contra a Corrupção solicitar aos serviços públicos competentes a colocação no Serviço do Comissariado de funcionários ou agentes necessários à execução das diligências e dos actos que se integrem no âmbito das suas competências ou sejam impostos pelo dever de cooperação.
+
+## Artigo 33.º
+
+## Prestação de serviços e despesas reservadas
+
+1. O Comissariado contra a Corrupção pode, em casos excepcionais, celebrar contratos com entidades públicas ou privadas para a realização de acções de formação, estudos e trabalhos de natureza técnica e de carácter eventual.
+
+2. Quando necessidades especiais de prevenção e investigação o exigirem, pode o Comissário contra a Corrupção autorizar a realização de despesas independentemente de quaisquer formalidades.
+
+3. As despesas referidas no número anterior implicam a existência de um registo secreto a cargo do Comissário contra a Corrupção e visado pelo Chefe do Executivo.
+
+## Artigo 34.º
+
+## Remissões
+
+1. O disposto no artigo 26.º aplica-se aos assessores, investigadores, demais pessoal de apoio e a todos os que colaborem com o Comissariado contra a Corrupção.
+
+2. Os assessores e demais pessoal de apoio beneficiam do disposto no n.º 3 do artigo 21.º.
+
+## SECÇÃO IV
+
+## Cartão de identificação e uso de armas
+
+## Artigo 35.º
+
+## Cartão de identificação
+
+1. O Chefe do Executivo emite «cartão especial de identificação» para o Comissário contra a Corrupção.
+
+2. O Comissário contra a Corrupção emite para os seus adjuntos «cartão especial de identificação» e para o pessoal de apoio, «cartão especial de identificação» ou «cartão comum de identificação».
+
+3. Os titulares do «cartão especial de identificação» têm, no exercício das suas funções, livre trânsito e acesso a todos os locais de funcionamento da Administração da Região Administrativa Especial de Macau, incluindo os organismos e serviços de segurança interna e as pessoas colectivas de direito público.
+
+## Artigo 36.º
+
+## Uso de armas
+
+1. Aos adjuntos e ao pessoal de direcção e chefia, assessores e investigadores do Serviço do Comissariado contra a Corrupção afectos à realização de inquérito penal, pode ser concedido, em casos pontuais e mediante despacho do Comissário contra a Corrupção, o direito à detenção, uso e porte de arma de serviço, de calibre e tipo aprovados por despacho do Chefe do Executivo.
+
+2. Os deveres especiais do pessoal referido no número anterior decorrentes de detenção, uso e porte de armas de serviço são definidos em regulamento próprio, que deve ser publicado no Boletim Oficial da Região Administrativa Especial de Macau.
+
+## CAPÍTULO III
+
+## Serviço do Comissariado contra a Corrupção
+
+## Artigo 37.º
+
+## Finalidade, autonomia e instalação
+
+1. O Serviço do Comissariado contra a Corrupção tem por função prestar o apoio técnico e administrativo necessário ao desempenho das atribuições definidas na presente lei.
+
+2. O Serviço do Comissariado contra a Corrupção é dotado de autonomia administrativa, financeira e patrimonial.
+
+3. O Serviço do Comissariado contra a Corrupção funcionará em instalações próprias.
+
+## Artigo 38.º
+
+## Competência administrativa e disciplinar
+
+1. Compete ao Comissário contra a Corrupção praticar todos os actos relativos ao provimento e à situação funcional do pessoal do Comissariado contra a Corrupção e exercer sobre ele o poder disciplinar.
+
+2. Sempre que o Comissário contra a Corrupção mande proceder a averiguações internas, cabe a uma subunidade específica do Serviço do Comissariado contra a Corrupção prestar todo o apoio necessário.
+
+3. Por despacho do Chefe do Executivo é criada uma comissão especializada para fiscalizar os problemas relacionados com queixas de natureza não criminal contra o pessoal do Comissariado contra a Corrupção.
+
+## Artigo 39.º
+
+## Regime do pessoal
+
+Em tudo o que não esteja especialmente regulado na presente lei e nos demais diplomas complementares, são aplicáveis, com as necessárias adaptações, as disposições de carácter geral que regem os trabalhadores da função pública.
+
+## Artigo 40.º
+
+## Orçamento
+
+1. O Comissariado contra a Corrupção submete o seu orçamento ao Chefe do Executivo para ser incluída uma verba global destinada ao Comissariado contra a Corrupção na parte das despesas do Orçamento Geral da Região Administrativa Especial de Macau.
+
+2. As transferências de verbas entre dotações do Serviço do Comissariado contra a Corrupção dependem da aprovação do Comissário contra a Corrupção.
+
+## Artigo 41.º
+
+## Fiscalização e apreciação
+
+Até 31 de Março de cada ano, o Comissariado contra a Corrupção submete à fiscalização e apreciação do Chefe do Executivo as contas do ano económico anterior.
+
+## CAPÍTULO IV
+
+## Disposições finais
+
+## Artigo 42.º
+
+## Diploma complementar
+
+1. O Chefe do Executivo, mediante regulamento administrativo, dará execução à presente lei, fixando a dotação de pessoal e as suas funções, a organização e o funcionamento do Serviço do Comissariado contra a Corrupção.
+
+2. [Revogado]
+
+## Artigo 43.º
+
+## Encargos orçamentais
+
+[Revogado]
+
+## Artigo 44.º
+
+## Norma revogatória
+
+[Revogado]
+
+## Artigo 45.º
+
+## Entrada em vigor
+
+O presente diploma entra em vigor no dia seguinte ao da sua publicação.
+
+Aprovada em 7 de Agosto de 2000.
+
+A Presidente da Assembleia Legislativa, Susana Chou.
+
+Assinada em 10 de Agosto de 2000.
+
+Publique-se.
+
+O Chefe do Executivo, Ho Hau Wah.

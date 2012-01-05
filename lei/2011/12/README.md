@@ -1,0 +1,7 @@
+# Lei do Orçamento de 2012
+
+Lei n.º 12/2011 · 1 versions, from 2012-01-05 (latest in force: 2012-01-05) · <https://bo.dsaj.gov.mo/bo/i/2011/52/lei12.asp>
+
+| Provision | File | Changes | Last changed |
+| --- | --- | ---: | --- |
+| Lei n.º 12/2011 | [texto.md](texto.md) | 0 |  |

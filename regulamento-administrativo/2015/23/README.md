@@ -1,0 +1,7 @@
+# Alteração ao Regulamento Administrativo n.º 14/2013 (Organização e funcionamento da Direcção dos Serviços de Assuntos Marítimos e de Água). </td> <td Class="col-md-3 text-right text-nowrap"> <a class='' href='https://bo.dsaj.gov.mo/bo/i/2015/50/extra/bo.asp'>Número Extraordinário, <br>2015/12/20</a> </td> </tr> <tr> <td class="col-md-9"> <a href="/pt/bo/a/link/37011">Regulamento Administrativo n.º 22/2015</a>, Regime de gestão de deposição do material dragado no mar. </td> <td Class="col-md-3 text-right text-nowrap"> <a class='' href='https://bo.dsaj.gov.mo/bo/i/2015/50/extra/bo.asp'>Número Extraordinário, <br>2015/12/20</a> </td> </tr> <tr> <td class="col-md-9"> <a href="/pt/bo/a/link/37010">Regulamento Administrativo n.º 21/2015</a>, Regulamentação sobre a navegação de embarcações e o respectivo pessoal a bordo. </td> <td Class="col-md-3 text-right text-nowrap"> <a class='' href='https://bo.dsaj.gov.mo/bo/i/2015/50/extra/bo.asp'>Número Extraordinário, <br>2015/12/20</a> </td> </tr> <tr> <td class="col-md-9"> <a href="/pt/bo/a/link/36953">Regulamento Administrativo n.º 20/2015</a>, Organização e funcionamento do Instituto Cultural
+
+Regulamento Administrativo n.º 23/2015 · 1 versions, from 2015-12-20 (latest in force: 2015-12-20) · <https://bo.dsaj.gov.mo/bo/i/2015/50/extra/regadm23.asp>
+
+| Provision | File | Changes | Last changed |
+| --- | --- | ---: | --- |
+| Regulamento Administrativo n.º 23/2015 | [texto.md](texto.md) | 0 |  |

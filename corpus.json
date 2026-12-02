@@ -1,0 +1,16 @@
+{
+ "corpus": "mo/national/acts",
+ "path": "macau/national/acts",
+ "acts": 64,
+ "future_branch": "future",
+ "publisher": "Legislative Assembly of the Macao SAR (al.gov.mo)",
+ "name": "Macau",
+ "code": "MO",
+ "coverage": "64 acts, 64 dated versions from 1999-12-20 to 2026-10-01; current text only, as the publisher gave it",
+ "history": "current-only",
+ "history_from": "1999-12-20",
+ "record_to": "2026-11-05",
+ "checked_on": "2026-11-05",
+ "record_note": "Publisher: Legislative Assembly of the Macao SAR (al.gov.mo).",
+ "in_force_trailer": "In-force"
+}

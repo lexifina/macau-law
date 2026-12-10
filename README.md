@@ -82,7 +82,7 @@ Cada commit é atribuído ao seu editor como "versão mais antiga disponível": 
 
 Veja [`LICENSE`](LICENSE). As fontes não indicam nenhuma licença: a Lei Básica (do sítio da Assembleia Legislativa) e os códigos e leis (do Boletim Oficial, publicado pela Imprensa Oficial) são textos jurídicos oficiais, reproduzidos para consulta com atribuição aos seus editores. A organização deste repositório, as mensagens de commit e as ferramentas são da Lexifina, sob a licença Creative Commons Atribuição 4.0 Internacional.
 
-Nenhum modelo de IA escreveu, traduziu ou corrigiu texto jurídico, e nenhum é executado quando a história é construída; os scripts foram escritos por modelos de IA, Claude Opus 5.5 e GPT-6 (veja [`REPRODUCE.md`](REPRODUCE.md)).
+Nenhum modelo de IA escreveu, traduziu ou corrigiu texto jurídico, e nenhum é executado quando a história é construída; os scripts foram escritos por modelos de IA, an AI model e GPT-6 (veja [`REPRODUCE.md`](REPRODUCE.md)).
 
 Esta é uma tradução da versão inglesa ([README.en.md](README.en.md)); em caso de divergência, prevalece a versão inglesa.
 

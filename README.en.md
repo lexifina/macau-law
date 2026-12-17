@@ -13,7 +13,7 @@ Part of [lexifina/global-law](https://github.com/lexifina/global-law), one git h
 
 **What is in it now:** 64 acts, each with one version: the Basic Law (preamble and 145 articles) and its three Annexes, in Chinese; the Civil, Commercial, Penal and Criminal Procedure Codes and Lei n.º 7/2008, the Labour Relations Law, as updated texts in Portuguese; and 57 laws of the Legislative Assembly of 2018 to 2026, each as first published, in Portuguese. [`REPRODUCE.md`](REPRODUCE.md) lists every act with its version and how each was chosen.
 
-The codes are in `code/` (`code/codigo-civil/art-001.md` is Article 1 of the Código Civil), the Assembly laws in `lei/<year>/<number>/texto.md` (`lei/2024/6/texto.md` is Lei n.º 6/2024, the Lei sindical), the Labour Relations Law in `lei-relacoes-trabalho/` (`art-046.md` is Article 46, Direito a férias), the Basic Law in `basic-law/` and its Annexes in `annexes/`. [`data/paths.json`](data/paths.json) maps each act id to its folder.
+The codes are in `code/` (`code/codigo-civil/art-001.md` is Article 1 of the Código Civil), the Assembly laws in `lei/<year>/<number>/texto.md` (`lei/2024/6/texto.md` is Lei n.º 6/2024, the Lei sindical), the Labour Relations Law in `lei/2008/lei-relacoes-trabalho/` (`art-046.md` is Article 46, Direito a férias), the Basic Law in `basic-law/` and its Annexes in `annexes/`. [`data/paths.json`](data/paths.json) maps each act id to its folder.
 
 The text is in Macau's two official languages, as the sources print it: Chinese (traditional) for the Basic Law and its Annexes, Portuguese for the rest. An English translation is not part of this record.
 
@@ -21,9 +21,9 @@ The text is in Macau's two official languages, as the sources print it: Chinese 
 
 | Question | Command |
 | --- | --- |
-| Every change to Article 46 of the Labour Relations Law | `git log -p --word-diff -- lei-relacoes-trabalho/art-046.md` |
-| Who is credited with each line of Article 46? | `git blame lei-relacoes-trabalho/art-046.md` |
-| Every version of the Labour Relations Law, with its day | `git log --format="%h %(trailers:key=In-force,valueonly,separator=) %an" -- lei-relacoes-trabalho ':!lei-relacoes-trabalho/README.md'` |
+| Every change to Article 46 of the Labour Relations Law | `git log -p --word-diff --follow -- lei/2008/lei-relacoes-trabalho/art-046.md` |
+| Who is credited with each line of Article 46? | `git blame lei/2008/lei-relacoes-trabalho/art-046.md` |
+| Every version of the Labour Relations Law, with its day | `git log --format="%h %(trailers:key=In-force,valueonly,separator=) %an" -- lei/2008/lei-relacoes-trabalho lei-relacoes-trabalho ':!*/README.md'` |
 | Article 46 as the record holds it on 1 January 2026 | `python tools/on.py 2026-01-01 lei-relacoes-trabalho art-046` |
 
 **Outside git**, we also host this record publicly, for free:
@@ -40,7 +40,7 @@ Both assistants read the record through the free Global law connector (MCP, `htt
 ```sh
 git clone --depth 1 https://github.com/lexifina/global-law && cd global-law
 python3 tools/countries.py add macau/national/acts
-python3 tools/law.py show 2026-01-01 macau/national/acts/lei-relacoes-trabalho/art-046.md
+python3 tools/law.py show 2026-01-01 macau/national/acts/lei/2008/lei-relacoes-trabalho/art-046.md
 ```
 
 Opened in Claude Code, Cursor, VS Code or Codex, the clone also starts a local MCP server with the same tools ([MCP.md](https://github.com/lexifina/global-law/blob/main/MCP.md)).
@@ -66,7 +66,7 @@ Every commit is credited to its publisher as the "oldest version available": `Le
 
 - **Earlier versions.** Each act has one text; the codes' footnotes naming the laws that amended them are left out, and no change is credited to an amending law.
 - **Most of Macau's law.** No Assembly law from before 2018 and only part of those since, no decree-law from before 1999 other than the four codes, and no administrative regulations.
-- **Seven laws not yet in force** (Lei n.º 4, 7, 8, 9, 10, 14 and 15/2026, taking effect from 1 December 2026 to 1 September 2027): their folders hold only a README, without the text.
+- **Seven laws not yet in force** (Lei n.º 4, 7, 8, 9, 10, 14 and 15/2026, taking effect from 1 December 2026 to 1 September 2027): their folders (`lei/2026/lei-4-2026/` and so on) hold only a README, without the text.
 - **The other official language.** The codes and laws are here in Portuguese only, the Basic Law in Chinese only.
 - **Case law.** No court decisions are part of this record.
 

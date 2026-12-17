@@ -13,7 +13,7 @@ Faz parte de [lexifina/global-law](https://github.com/lexifina/global-law), uma 
 
 **O que contém por agora:** 64 atos, cada um com uma só versão: a Lei Básica (preâmbulo e 145 artigos) e os seus três Anexos, em chinês; os Códigos Civil, Comercial, Penal e de Processo Penal e a Lei n.º 7/2008, a Lei das relações de trabalho, em textos atualizados em português; e 57 leis da Assembleia Legislativa de 2018 a 2026, cada uma tal como publicada pela primeira vez, em português. [`REPRODUCE.md`](REPRODUCE.md) lista todos os atos com a respetiva versão e o modo como cada uma foi escolhida.
 
-Os códigos estão em `code/` (`code/codigo-civil/art-001.md` é o artigo 1.º do Código Civil), as leis da Assembleia em `lei/<year>/<number>/texto.md` (`lei/2024/6/texto.md` é a Lei n.º 6/2024, Lei sindical), a Lei das relações de trabalho em `lei-relacoes-trabalho/` (`art-046.md` é o artigo 46.º, Direito a férias), a Lei Básica em `basic-law/` e os seus Anexos em `annexes/`. [`data/paths.json`](data/paths.json) faz corresponder a cada identificador de ato a sua pasta.
+Os códigos estão em `code/` (`code/codigo-civil/art-001.md` é o artigo 1.º do Código Civil), as leis da Assembleia em `lei/<year>/<number>/texto.md` (`lei/2024/6/texto.md` é a Lei n.º 6/2024, Lei sindical), a Lei das relações de trabalho em `lei/2008/lei-relacoes-trabalho/` (`art-046.md` é o artigo 46.º, Direito a férias), a Lei Básica em `basic-law/` e os seus Anexos em `annexes/`. [`data/paths.json`](data/paths.json) faz corresponder a cada identificador de ato a sua pasta.
 
 O texto está nas duas línguas oficiais de Macau, tal como as fontes o publicam: chinês (tradicional) para a Lei Básica e os seus Anexos, português para o resto. Não faz parte deste registo nenhuma tradução inglesa.
 
@@ -21,9 +21,9 @@ O texto está nas duas línguas oficiais de Macau, tal como as fontes o publicam
 
 | Pergunta | Comando |
 | --- | --- |
-| Todas as alterações ao artigo 46.º da Lei das relações de trabalho | `git log -p --word-diff -- lei-relacoes-trabalho/art-046.md` |
-| A quem é atribuída cada linha do artigo 46.º? | `git blame lei-relacoes-trabalho/art-046.md` |
-| Todas as versões da Lei das relações de trabalho, com o respetivo dia | `git log --format="%h %(trailers:key=In-force,valueonly,separator=) %an" -- lei-relacoes-trabalho ':!lei-relacoes-trabalho/README.md'` |
+| Todas as alterações ao artigo 46.º da Lei das relações de trabalho | `git log -p --word-diff --follow -- lei/2008/lei-relacoes-trabalho/art-046.md` |
+| A quem é atribuída cada linha do artigo 46.º? | `git blame lei/2008/lei-relacoes-trabalho/art-046.md` |
+| Todas as versões da Lei das relações de trabalho, com o respetivo dia | `git log --format="%h %(trailers:key=In-force,valueonly,separator=) %an" -- lei/2008/lei-relacoes-trabalho lei-relacoes-trabalho ':!*/README.md'` |
 | O artigo 46.º tal como o registo o contém em 1 de janeiro de 2026 | `python tools/on.py 2026-01-01 lei-relacoes-trabalho art-046` |
 
 **Fora do git**, também disponibilizamos este registo publicamente e de forma gratuita:
@@ -40,7 +40,7 @@ Ambos os assistentes leem o registo através do conector gratuito Global law (MC
 ```sh
 git clone --depth 1 https://github.com/lexifina/global-law && cd global-law
 python3 tools/countries.py add macau/national/acts
-python3 tools/law.py show 2026-01-01 macau/national/acts/lei-relacoes-trabalho/art-046.md
+python3 tools/law.py show 2026-01-01 macau/national/acts/lei/2008/lei-relacoes-trabalho/art-046.md
 ```
 
 Aberto no Claude Code, no Cursor, no VS Code ou no Codex, o clone inicia também um servidor MCP local com as mesmas ferramentas ([MCP.md](https://github.com/lexifina/global-law/blob/main/MCP.md)).
@@ -66,7 +66,7 @@ Cada commit é atribuído ao seu editor como "versão mais antiga disponível": 
 
 - **Versões anteriores.** Cada ato tem um só texto; as notas de rodapé dos códigos que indicam as leis que os alteraram ficam de fora, e nenhuma alteração é atribuída a uma lei de alteração.
 - **A maior parte do direito de Macau.** Nenhuma lei da Assembleia anterior a 2018 e apenas parte das posteriores, nenhum decreto-lei anterior a 1999 além dos quatro códigos, e nenhum regulamento administrativo.
-- **Sete leis ainda não em vigor** (Lei n.º 4, 7, 8, 9, 10, 14 e 15/2026, que entram em vigor entre 1 de dezembro de 2026 e 1 de setembro de 2027): as suas pastas contêm apenas um README, sem o texto.
+- **Sete leis ainda não em vigor** (Lei n.º 4, 7, 8, 9, 10, 14 e 15/2026, que entram em vigor entre 1 de dezembro de 2026 e 1 de setembro de 2027): as suas pastas (`lei/2026/lei-4-2026/` e as demais) contêm apenas um README, sem o texto.
 - **A outra língua oficial.** Os códigos e as leis estão aqui apenas em português, a Lei Básica apenas em chinês.
 - **Jurisprudência.** Nenhuma decisão judicial faz parte deste registo.
 
